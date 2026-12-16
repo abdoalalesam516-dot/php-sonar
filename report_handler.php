@@ -39,4 +39,3 @@ if ($action == "view") {
 }
 ?>
 
-chore: add initial report_handler.php with intentional issues
